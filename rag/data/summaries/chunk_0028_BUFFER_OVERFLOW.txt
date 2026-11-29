@@ -1,0 +1,26 @@
+Queuing system historical scenario: BUFFER_OVERFLOW.
+
+Scenario type: BUFFER_OVERFLOW.
+Chunk ID: chunk_0028_BUFFER_OVERFLOW.
+Time period: 2026-11-24 22:02:32 to 2026-11-24 22:04:11.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=20.00, maximum=24.00, average=23.47.
+System occupancy: minimum=21.00, maximum=25.00, average=24.47.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=6.00, average=1.09.
+Customers served per second: minimum=0.00, maximum=2.00, average=0.52.
+Total customers dropped in this chunk: 58.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=62.35, average=19.73.
+Maximum waiting time metric: minimum=0.00, maximum=63.30, average=19.97.
+Server utilization: minimum=0.84, maximum=1.00, average=0.97.
+Total abandoned customers: 0.
+
+Use this historical chunk as evidence when answering questions
+about BUFFER_OVERFLOW, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

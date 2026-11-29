@@ -1,0 +1,26 @@
+Queuing system historical scenario: ARRIVAL_SURGE.
+
+Scenario type: ARRIVAL_SURGE.
+Chunk ID: chunk_0008_ARRIVAL_SURGE.
+Time period: 2026-11-24 21:38:32 to 2026-11-24 21:40:11.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=20.00, maximum=24.00, average=23.21.
+System occupancy: minimum=21.00, maximum=25.00, average=24.21.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=3.00, average=0.93.
+Customers served per second: minimum=0.00, maximum=3.00, average=0.46.
+Total customers dropped in this chunk: 50.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=62.90, average=20.76.
+Maximum waiting time metric: minimum=0.00, maximum=62.90, average=20.80.
+Server utilization: minimum=0.88, maximum=1.00, average=0.98.
+Total abandoned customers: 0.
+
+Use this historical chunk as evidence when answering questions
+about ARRIVAL_SURGE, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

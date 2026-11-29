@@ -1,0 +1,26 @@
+Queuing system historical scenario: SERVICE_SLOWDOWN.
+
+Scenario type: SERVICE_SLOWDOWN.
+Chunk ID: chunk_0016_SERVICE_SLOWDOWN.
+Time period: 2026-11-24 21:47:52 to 2026-11-24 21:49:31.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=3.00, maximum=21.00, average=14.41.
+System occupancy: minimum=4.00, maximum=22.00, average=15.41.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=3.00, average=0.34.
+Customers served per second: minimum=0.00, maximum=2.00, average=0.18.
+Total customers dropped in this chunk: 0.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=61.80, average=6.02.
+Maximum waiting time metric: minimum=0.00, maximum=63.40, average=6.45.
+Server utilization: minimum=0.83, maximum=1.00, average=0.99.
+Total abandoned customers: 0.
+
+Use this historical chunk as evidence when answering questions
+about SERVICE_SLOWDOWN, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

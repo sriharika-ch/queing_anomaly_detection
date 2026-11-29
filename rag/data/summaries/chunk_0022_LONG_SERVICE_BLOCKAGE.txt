@@ -1,0 +1,26 @@
+Queuing system historical scenario: LONG_SERVICE_BLOCKAGE.
+
+Scenario type: LONG_SERVICE_BLOCKAGE.
+Chunk ID: chunk_0022_LONG_SERVICE_BLOCKAGE.
+Time period: 2026-11-24 21:55:12 to 2026-11-24 21:56:51.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=14.00, maximum=24.00, average=20.03.
+System occupancy: minimum=15.00, maximum=25.00, average=21.03.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=3.00, average=0.26.
+Customers served per second: minimum=0.00, maximum=1.00, average=0.07.
+Total customers dropped in this chunk: 1.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=89.90, average=5.93.
+Maximum waiting time metric: minimum=0.00, maximum=88.20, average=5.90.
+Server utilization: minimum=0.94, maximum=1.00, average=1.00.
+Total abandoned customers: 13.
+
+Use this historical chunk as evidence when answering questions
+about LONG_SERVICE_BLOCKAGE, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

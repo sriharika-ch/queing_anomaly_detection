@@ -1,0 +1,26 @@
+Queuing system historical scenario: SYSTEM_RECOVERY.
+
+Scenario type: SYSTEM_RECOVERY.
+Chunk ID: chunk_0034_SYSTEM_RECOVERY.
+Time period: 2026-11-24 22:08:12 to 2026-11-24 22:09:51.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=0.00, maximum=1.00, average=0.03.
+System occupancy: minimum=0.00, maximum=2.00, average=0.22.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=2.00, average=0.14.
+Customers served per second: minimum=0.00, maximum=1.00, average=0.15.
+Total customers dropped in this chunk: 0.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=6.30, average=0.10.
+Maximum waiting time metric: minimum=0.00, maximum=1.10, average=0.03.
+Server utilization: minimum=0.00, maximum=1.00, average=0.19.
+Total abandoned customers: 0.
+
+Use this historical chunk as evidence when answering questions
+about SYSTEM_RECOVERY, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

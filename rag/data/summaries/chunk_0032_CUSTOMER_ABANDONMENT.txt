@@ -1,0 +1,26 @@
+Queuing system historical scenario: CUSTOMER_ABANDONMENT.
+
+Scenario type: CUSTOMER_ABANDONMENT.
+Chunk ID: chunk_0032_CUSTOMER_ABANDONMENT.
+Time period: 2026-11-24 22:06:12 to 2026-11-24 22:07:51.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=0.00, maximum=19.00, average=4.48.
+System occupancy: minimum=0.00, maximum=20.00, average=5.46.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=4.00, average=0.73.
+Customers served per second: minimum=0.00, maximum=3.00, average=0.60.
+Total customers dropped in this chunk: 0.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=43.65, average=5.20.
+Maximum waiting time metric: minimum=0.00, maximum=45.10, average=4.87.
+Server utilization: minimum=0.00, maximum=1.00, average=0.95.
+Total abandoned customers: 24.
+
+Use this historical chunk as evidence when answering questions
+about CUSTOMER_ABANDONMENT, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.

@@ -1,0 +1,26 @@
+Queuing system historical scenario: NORMAL.
+
+Scenario type: NORMAL.
+Chunk ID: chunk_0013_NORMAL.
+Time period: 2026-11-24 21:44:32 to 2026-11-24 21:46:11.
+Number of historical records: 100.
+
+Queue conditions:
+Queue length: minimum=0.00, maximum=3.00, average=0.81.
+System occupancy: minimum=0.00, maximum=4.00, average=1.55.
+Queue capacity values: [np.int64(25)].
+
+Arrival and service conditions:
+Arrivals per second: minimum=0.00, maximum=2.00, average=0.34.
+Customers served per second: minimum=0.00, maximum=2.00, average=0.31.
+Total customers dropped in this chunk: 0.
+
+Waiting and performance conditions:
+Average waiting time: minimum=0.00, maximum=10.30, average=0.58.
+Maximum waiting time metric: minimum=0.00, maximum=10.30, average=0.68.
+Server utilization: minimum=0.00, maximum=1.00, average=0.73.
+Total abandoned customers: 0.
+
+Use this historical chunk as evidence when answering questions
+about NORMAL, queue buildup, customer arrivals, service
+performance, waiting times, dropped customers and system behavior.
