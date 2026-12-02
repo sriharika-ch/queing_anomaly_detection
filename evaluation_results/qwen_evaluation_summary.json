@@ -1,0 +1,16 @@
+{
+    "model": "qwen3:4b",
+    "generation_options": {
+        "temperature": 0.1,
+        "num_ctx": 4096,
+        "num_predict": 500
+    },
+    "request_timeout_seconds": 180.0,
+    "total_test_cases": 2,
+    "request_success_rate_percent": 100.0,
+    "format_compliance_rate_percent": 0.0,
+    "evidence_availability_rate_percent": 100.0,
+    "nonempty_evidence_section_rate_percent": 50.0,
+    "average_generation_time_seconds": 82.549,
+    "evaluation_scope": "Two representative generated explanations: NORMAL and ARRIVAL_SURGE. Checks request completion, required heading format, and whether the evidence section is non-empty. Does not independently measure factual correctness, hallucination rate, or semantic faithfulness."
+}

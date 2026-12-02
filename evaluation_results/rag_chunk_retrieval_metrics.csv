@@ -1,0 +1,8 @@
+scenario,expected_chunks,loaded_chunks,precision,recall,f1_score,records_after_deduplication,unique_timestamps
+NORMAL,10,10,1.0,1.0,1.0,720,720
+ARRIVAL_SURGE,5,5,1.0,1.0,1.0,360,360
+SERVICE_SLOWDOWN,5,5,1.0,1.0,1.0,360,360
+LONG_SERVICE_BLOCKAGE,5,5,1.0,1.0,1.0,360,360
+BUFFER_OVERFLOW,5,5,1.0,1.0,1.0,360,360
+CUSTOMER_ABANDONMENT,2,2,1.0,1.0,1.0,120,120
+SYSTEM_RECOVERY,2,2,1.0,1.0,1.0,120,120

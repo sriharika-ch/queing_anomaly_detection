@@ -1,0 +1,8 @@
+query,expected_scenario,predicted_scenario,correct
+Explain the normal operation scenario,NORMAL,NORMAL,True
+Explain the arrival surge scenario,ARRIVAL_SURGE,ARRIVAL_SURGE,True
+Explain the service slowdown scenario,SERVICE_SLOWDOWN,SERVICE_SLOWDOWN,True
+Explain the long service blockage scenario,LONG_SERVICE_BLOCKAGE,LONG_SERVICE_BLOCKAGE,True
+Explain the buffer overflow scenario,BUFFER_OVERFLOW,BUFFER_OVERFLOW,True
+Explain customer abandonment,CUSTOMER_ABANDONMENT,CUSTOMER_ABANDONMENT,True
+Explain the system recovery scenario,SYSTEM_RECOVERY,SYSTEM_RECOVERY,True

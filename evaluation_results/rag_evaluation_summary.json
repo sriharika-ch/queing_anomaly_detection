@@ -1,0 +1,11 @@
+{
+    "total_chromadb_documents": 34,
+    "scenario_identification_accuracy_percent": 100.0,
+    "expected_chunks": 34,
+    "loaded_chunks": 34,
+    "chunk_precision_percent": 100.0,
+    "chunk_recall_percent": 100.0,
+    "chunk_f1_percent": 100.0,
+    "comparison_query_routing": true,
+    "evaluation_scope": "Scenario routing and chunk-file coverage. Does not measure semantic relevance or answer faithfulness."
+}

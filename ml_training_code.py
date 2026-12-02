@@ -317,7 +317,17 @@ print("\nANOMALY TYPES LEARNED:")
 for anomaly_type in type_model.classes_:
     print(anomaly_type)
 
+import joblib
+from pathlib import Path
 
+MODELS_DIR = Path(__file__).resolve().parent / "models"
+MODELS_DIR.mkdir(exist_ok=True)
+
+joblib.dump(binary_model, MODELS_DIR / "binary_model.joblib")
+joblib.dump(type_model, MODELS_DIR / "type_model.joblib")
+joblib.dump(feature_columns, MODELS_DIR / "feature_columns.joblib")
+
+print("\nModels saved to:", MODELS_DIR)
 # ==========================================
 # 8. VALIDATION PERFORMANCE
 # ==========================================

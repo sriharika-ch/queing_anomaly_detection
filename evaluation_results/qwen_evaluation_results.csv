@@ -1,0 +1,47 @@
+scenario,evidence_available,request_success,format_compliance,evidence_section_nonempty,generation_time_seconds,error,answer
+NORMAL,True,True,False,True,88.347,Required heading missing: Summary:,"We are given:
+  ML prediction: NORMAL
+  Anomaly probability: 2.00%
+
+  INPUT PARAMETERS: None
+
+  RETRIEVED RAG EVIDENCE: 
+      SCENARIO: NORMAL
+      Retrieved chunks: all are 'chunk_0001_NORMAL', ... up to 'chunk_0015_NORMAL'
+      Records after removing overlapping timestamps: 720
+
+  Queue length: 
+      Min: 0.00, Max: 24.00, Avg: 2.28
+  System occupancy:
+      Min: 0.00, Max: 25.00, Avg: 3.02
+  Average waiting time:
+      Min: 0.00, Max: 47.10, Avg: 2.31
+  Maximum waiting time:
+      Min: 0.00, Max: 45.10, Avg: 2.35
+  Highest observed waiting time: 45.10
+  Server utilization:
+      Min: 0.00, Max: 1.00, Avg: 0.72
+  Total arrivals: 243
+  Total served: 261
+  Total dropped: 1
+  Total abandoned: 0
+
+We must write exactly four headings:
+
+1. Summary:
+   - State the ML prediction and its predicted anomaly type (if applicable). Here, the prediction is NORMAL, so we say: ""The queue is predicted to be in a normal condition.""
+
+2. Evidence from the data:
+   - We have the retrieved evidence: all chunks are labeled as NORMAL, and the data metrics are within typical ranges. We note the specific numbers provided.
+
+3. Interpretation (not confirmed fact):
+   - We must explain what the evidence may indicate without presenting as confirmed facts. Since the model says NORMAL, we can say that the system is operating within expected patterns. But note: the highest waiting time is 45.10 seconds (which is above the average of 2.31) but the model still says normal. We don't have to overinterpret.
+
+4. Possible corrective actions:
+   - For NORMAL, we use the exact instruction: ""No corrective action is needed based on this prediction.""
+
+Important: 
+  - Never change the ML prediction (it's NORMAL).
+  - Use"
+ARRIVAL_SURGE,True,True,False,False,76.751,Required heading missing: Summary:,"Summary:The ML model predicts an ANOMALY of type ARRIVAL_SURGE with 98% probability and 97% confidence.
+Evidence from the data:"
